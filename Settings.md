@@ -49,7 +49,7 @@ One switch per feature: Music, Timers, To-do, Water, Shelf, Clipboard, System, C
 
 ## Mascot
 
-Show or hide Piztki, eyes that follow the pointer, dancing to music, a wave when the notch opens, moods (sleepy late at night, happy after a win, sad on a low battery), and levels that grow as you finish tasks, focus sessions, and water.
+Show or hide Piztki, eyes that follow the pointer, dancing to music, a wave when the notch opens, moods (sleepy late at night, happy after a win, sad on a low battery).
 
 ## Style
 

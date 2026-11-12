@@ -16,7 +16,7 @@ Piztki is a small notch that sits at the top of your Windows screen. This page e
 Everything you type or set in Piztki is stored in a single settings file in your Windows user folder (`%LocalAppData%\Piztki\settings.json`):
 
 - to-do tasks, notes, shortcuts, and calendar events
-- water count, focus time, and level
+- water count and focus time
 - the list of files on your shelf (the paths, not the files themselves)
 - your settings
 

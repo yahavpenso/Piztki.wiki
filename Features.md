@@ -26,7 +26,7 @@ The notch glows in the color of the album cover.
 
 ### The mascot
 
-A small night-sky cube with moods, hats, textures, and levels. It dances on the beat of whatever your PC is playing.
+A small night-sky cube with moods, hats, and textures. It dances on the beat of whatever your PC is playing.
 
 ![The mascot](https://raw.githubusercontent.com/yahavpenso/Piztki/main/docs/media/mascot.gif)
 
